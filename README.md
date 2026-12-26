@@ -6,7 +6,7 @@
 
 ### Hi 👋, I'm Bablu Kumar
 
-- 🔭 I’m currently working on Java, SpringBoot [Backend Development](https://github.com/kumarbablu5598/Springboot_Projects)
+- 🔭 I’m currently working on Java, SpringBoot [Backend Development](https://github.com/kumarbablu5598?tab=repositories)
 
 - 🌱 I’m currently learning **DevOps**
 
@@ -16,14 +16,14 @@
 
 - 📫 How to reach me **kumarbablu5598@gmail.com**
 
-- 📄 Know about my experiences  [Resume](https://drive.google.com/file/d/16zTPNum5VQ77OlRKRodC9MqbVYk4lLS7/view)
+- 📄 Know about my experiences  [Resume](https://drive.google.com/file/d/1w3My4YEZOkDbOAYy27VODuUPYxg-puCW/view?usp=drive_link)
 
 ### Connect with me:
 
 
 <p align="left">  
-<a href="https://twitter.com/BabluKu13130168/" target="_blank"><img src="https://img.icons8.com/color/35/000000/twitter--v2.png"/></a>
-<a href="https://www.facebook.com/bablu5598/" target="_blank"><img src="https://static-00.iconduck.com/assets.00/facebook-icon-512x512-seb542ju.png" height="32px" width="32px"/></a>
+<a href="https://x.com/babluyadav_5598" target="_blank"><img src="https://img.icons8.com/color/35/000000/twitter--v2.png"/></a>
+<a href="https://www.facebook.com/babluyadav5598/" target="_blank"><img src="https://static-00.iconduck.com/assets.00/facebook-icon-512x512-seb542ju.png" height="32px" width="32px"/></a>
 <a href="https://www.linkedin.com/in/bablu5598/" target="_blank"><img src="https://img.icons8.com/color/35/000000/linkedin.png"/></a>
 <a href="https://www.instagram.com/babluyadav_5598/" target="_blank"><img src="https://img.icons8.com/fluency/35/000000/instagram-new.png"/></a>
 <a href="mailto:kumarbablu5598@gmail.com" target="_blank"><img src="https://img.icons8.com/color/35/000000/gmail.png"/></a>
